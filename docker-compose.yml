@@ -14,7 +14,8 @@ services:
       test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-proot"]
       interval: 10s
       timeout: 5s
-      retries: 10
+      retries: 90
+      start_period: 60s
 
   backend:
     build: ./backend
